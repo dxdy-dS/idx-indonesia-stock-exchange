@@ -1,0 +1,12 @@
+# IDX Indonesia Stock Exchange API - Python Requirements
+
+# Core dependencies
+requests>=2.28.0
+
+# Required for Cloudflare bypass
+curl-cffi>=0.6.0
+
+# Optional dependencies for enhanced functionality
+pandas>=1.5.0          # For data analysis and manipulation
+matplotlib>=3.6.0      # For chart plotting and visualization
+openpyxl>=3.0.0        # For Excel file export
